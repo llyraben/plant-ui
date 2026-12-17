@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Росток · Календарь ухода</title><link rel="stylesheet" href="style.css">
+<header><strong>🌱 Росток</strong><form id="connect"><label>Сервер <input id="host" required placeholder="localhost:5000"></label><button>Подключить</button></form></header>
+<h1>Календарь ухода за растениями</h1>
+<p id="status" role="status">Введите адрес сервера и нажмите «Подключить».</p>
+<main><section><nav><button id="prev" aria-label="Предыдущий месяц">‹</button><h2 id="title"></h2><button id="next" aria-label="Следующий месяц">›</button><button id="today">Сегодня</button></nav>
+<div class="grid" id="week"></div><div class="grid" id="calendar"></div>
+<footer>🟠 В плане　 🟢 Выполнено</footer></section>
+<section><h2 id="date"></h2><div id="list"></div>
+<form id="editor"><fieldset disabled><legend>Запланировать уход</legend>
+<label>Растение<input name="plant" required maxlength="80" placeholder="Например, монстера"></label>
+<label>Вид ухода<select name="kind"><option>Полив</option><option>Подкормка</option><option>Пересадка</option><option>Опрыскивание</option></select></label>
+<label>Дата<input name="day" type="date" required></label>
+<label>Заметка<input name="note" maxlength="500" placeholder="Необязательно"></label>
+<button>Сохранить</button> <button type="button" id="cancel" hidden>Отмена</button></fieldset></form></section></main>
+<script type="module" src="main.js"></script></html>
